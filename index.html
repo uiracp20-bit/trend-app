@@ -285,7 +285,7 @@ strong { font-weight:650; }
       <h1><span class="logo">📈</span> Trend Following <span class="accent">Dashboard</span></h1>
       <div class="hero-meta">
         <span class="badge prep">🌙 EVENING PREP</span>
-        <span class="badge date">📅 03/12/2026</span>
+        <span class="badge date">📅 04/12/2026</span>
         <span class="badge">Strategy: <strong>Shark</strong></span>
         <span class="badge">Platform: <strong>IBKR</strong> · Long &amp; Short (shorts paper-only)</span>
         <span class="ny-clock" id="nyClock">🕐 Loading NY time...</span>
@@ -490,12 +490,12 @@ strong { font-weight:650; }
   <div class="footer"><strong>Trend Following System</strong> — Shark Strategy · IBKR · Long &amp; Short · All signals for educational purposes only.</div>
 </div>
 <script>
-// ─── Live Data (EVENING PREP 03/12/2026 20:02 AEDT) ── ✅ AUTO via yfinance ──
+// ─── Live Data (EVENING PREP 04/12/2026 12:42 AEDT) ── ✅ AUTO via yfinance ──
 const ASSETS = {
-  NVDA: { name:"NVIDIA Corporation", price:151.72, hiloVal:172.74, hiHigh:172.74, hiLow:163.25, rsi:39.66, hiloSignal:"SELL", netVol:"BEARISH", period:23 },
-  AAPL: { name:"Apple Inc.", price:350.95, hiloVal:347.68, hiHigh:355.15, hiLow:347.68, rsi:52.05, hiloSignal:"BUY", netVol:"BEARISH", period:9 },
-  META: { name:"Meta Platforms Inc.", price:646.3, hiloVal:607.6, hiHigh:628.74, hiLow:607.6, rsi:54.23, hiloSignal:"BUY", netVol:"BEARISH", period:15 },
-  QQQ: { name:"Nasdaq 100 ETF", price:666.26, hiloVal:684.2, hiHigh:684.2, hiLow:669.24, rsi:48.54, hiloSignal:"SELL", netVol:"BEARISH", period:30 }
+  NVDA: { name:"NVIDIA Corporation", price:150.57, hiloVal:170.28, hiHigh:170.28, hiLow:160.88, rsi:39.15, hiloSignal:"SELL", netVol:"BEARISH", period:23 },
+  AAPL: { name:"Apple Inc.", price:346.85, hiloVal:354.51, hiHigh:354.51, hiLow:347.38, rsi:47.86, hiloSignal:"SELL", netVol:"BEARISH", period:9 },
+  META: { name:"Meta Platforms Inc.", price:627.51, hiloVal:607.4, hiHigh:627.97, hiLow:607.4, rsi:49.14, hiloSignal:"BUY", netVol:"BEARISH", period:15 },
+  QQQ: { name:"Nasdaq 100 ETF", price:672.16, hiloVal:682.45, hiHigh:682.45, hiLow:667.36, rsi:50.35, hiloSignal:"SELL", netVol:"BEARISH", period:30 }
 };
 const LOG = [
   { date:"13/04/2026", ticker:"NVDA", hilo:"BUY",     netVol:"BEARISH", rsi:68.17, signal:"WATCH", price:188.63, stop:176.30 },
@@ -2748,6 +2748,11 @@ const LOG = [
   { date:"02/12/2026", ticker:"AAPL", hilo:"BUY", netVol:"BEARISH", rsi:52.05, signal:"WATCH", price:350.95, stop:347.68 },  // 👀 EVENING PREP 03/12/2026 20:02 AEDT
   { date:"02/12/2026", ticker:"META", hilo:"BUY", netVol:"BEARISH", rsi:54.23, signal:"WATCH", price:646.3, stop:607.6 },  // 👀 EVENING PREP 03/12/2026 20:02 AEDT
   { date:"02/12/2026", ticker:"QQQ", hilo:"SELL", netVol:"BEARISH", rsi:48.54, signal:"SELL", price:666.26, stop:684.2 },  // ❌ EVENING PREP 03/12/2026 20:02 AEDT
+
+  { date:"03/12/2026", ticker:"NVDA", hilo:"SELL", netVol:"BEARISH", rsi:39.15, signal:"SELL", price:150.57, stop:170.28 },  // ❌ EVENING PREP 04/12/2026 12:42 AEDT
+  { date:"03/12/2026", ticker:"AAPL", hilo:"SELL", netVol:"BEARISH", rsi:47.86, signal:"SELL", price:346.85, stop:354.51 },  // ❌ EVENING PREP 04/12/2026 12:42 AEDT
+  { date:"03/12/2026", ticker:"META", hilo:"BUY", netVol:"BEARISH", rsi:49.14, signal:"WATCH", price:627.51, stop:607.4 },  // 👀 EVENING PREP 04/12/2026 12:42 AEDT
+  { date:"03/12/2026", ticker:"QQQ", hilo:"SELL", netVol:"BEARISH", rsi:50.35, signal:"SELL", price:672.16, stop:682.45 },  // ❌ EVENING PREP 04/12/2026 12:42 AEDT
 ];
 
 // ─── Signal engine (unchanged from v1) ─────────────────────────────
